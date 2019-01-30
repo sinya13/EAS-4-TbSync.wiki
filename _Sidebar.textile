@@ -1,6 +1,6 @@
 General
 
-    * About
+    * "О Provider for Exchange ActiveSync":
     * Download & Install
     * Compatibility list
 
