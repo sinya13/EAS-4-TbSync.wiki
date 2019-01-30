@@ -11,8 +11,7 @@
 
 Кроме того, известно, что он работает со следующими серверными системами:
 
-    Microsoft Exchange [если поддерживается Exchange ActiveSync (EAS), а не только
-Exchange WebServices (EWS)]
+    Microsoft Exchange [если поддерживается Exchange ActiveSync (EAS), а не толькоExchange WebServices (EWS)]
     SOGo
     Kopano (Zarafa)
     Horde
