@@ -1,8 +1,8 @@
-Access to shared calendars is not part of the standard EAS protocol. Most of the time they are simply not announced via EAS, and if TbSync is not able to see them, it is not able to synchronize them.
+Доступ к общим календарям не является частью стандартного протокола EAS. Большую часть времени они просто не объявляются через EAS, и если TbSync не может их видеть, он не может их синхронизировать.
 
-It has been observed, that some 3rd party servers do support shared calendars vie EAS, but most Microsoft servers don't. However, Microsoft is working on this as well:
+Было замечено, что некоторые сторонние серверы поддерживают общие календари через EAS, но большинство серверов Microsoft не поддерживают. Тем не менее, Microsoft также работает над этим:
 
 [https://support.office.com/en-us/article/calendar-sharing-in-office-365-b576ecc3-0945-4d75-85f1-5efafb8a37b4](https://support.office.com/en-us/article/calendar-sharing-in-office-365-b576ecc3-0945-4d75-85f1-5efafb8a37b4)
 
 
-Besides the Exchange ActiveSync protocol (EAS), some providers also support the Exchange WebServices (EWS) protocol, which has shared calendar support by default. There are also some Thunderbird Add-Ons supporting EWS (ExQuilla, Exchange EWS Provider)
+Помимо протокола Exchange ActiveSync (EAS), некоторые провайдеры также поддерживают протокол Exchange WebServices (EWS), который по умолчанию поддерживает общий календарь. Есть также некоторые дополнения Thunderbird, поддерживающие EWS (ExQuilla, Exchange EWS Provider)
