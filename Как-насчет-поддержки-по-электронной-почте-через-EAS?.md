@@ -1,5 +1,5 @@
-The main feature of TbSync is to synchronize contacts, events and tasks to Thunderbird. The Exchange ActiveSync protocol itself also supports emails and some users have asked me to add email support via the TbSync account manager.
+Главная особенность TbSync - синхронизировать контакты, события и задачи с Thunderbird. Сам протокол Exchange ActiveSync также поддерживает электронную почту, и некоторые пользователи просили меня добавить поддержку электронной почты через менеджер учетных записей TbSync.
 
-However, Thunderbird is already a very sophisticated email client using the IMAP protocol and I do not know of any email provider who supports EAS but not IMAP.
+Однако Thunderbird уже является очень сложным почтовым клиентом, использующим протокол IMAP, и я не знаю ни одного провайдера электронной почты, который бы поддерживал EAS, но не IMAP.
 
-Furthermore, someone else has created an OWA connector for Thunderbird: https://addons.thunderbird.net/addon/owl-for-exchange/
+Кроме того, кто-то еще создал коннектор OWA для Thunderbird:: https://addons.thunderbird.net/addon/owl-for-exchange/
