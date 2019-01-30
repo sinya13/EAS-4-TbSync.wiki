@@ -3,4 +3,5 @@
 Однако Thunderbird уже является очень сложным почтовым клиентом, использующим протокол IMAP, и я не знаю ни одного провайдера электронной почты, который бы поддерживал EAS, но не IMAP.
 
 Кроме того, кто-то еще создал коннектор OWA для Thunderbird:
+
 [https://addons.thunderbird.net/addon/owl-for-exchange/](https://addons.thunderbird.net/addon/owl-for-exchange/)
