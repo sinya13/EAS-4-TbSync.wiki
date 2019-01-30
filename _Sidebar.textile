@@ -1,6 +1,6 @@
 General
 
-    * "О Provider for Exchange ActiveSync":
+    * "О Provider for Exchange ActiveSync":https://github.com/sinya13/EAS-4-TbSync/wiki/%D0%9E-Provider-for-Exchange-ActiveSync
     * Download & Install
     * Compatibility list
 
